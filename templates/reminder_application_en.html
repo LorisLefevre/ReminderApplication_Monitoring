@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LeanIX Lifecycle Reminder (POC)</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style_reminder_application.css') }}?v=3">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1 style="margin:0;">EA Lifecycle Reminder — POC</h1>
+        <p style="margin:4px 0 0; color:#6b7280;">LeanIX Simulation (Fact Sheets & Consumer Dependencies)</p>
+      </div>
+      <div class="controls">
+        <label for="simDate"><strong>Simulated date:</strong></label>
+        <input type="date" id="simDate" value="2026-12-30">
+        <button onclick="loadData()">Refresh</button>
+        <button onclick="runReminders()" style="background:#059669;">Run reminders</button>
+        <button onclick="generateReport()">Generate report</button>
+        <button onclick="downloadReport()">Download report</button>
+        <button onclick="window.location.href='/'" class="btn-lang">🇫🇷 FR</button>
+      </div>
+    </header>
+
+    <div class="main-layout">
+      <div class="main-content">
+        <div class="card">
+          <h2 style="margin-top:0;">Monitored Applications</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Application</th>
+                <th>Product Owner</th>
+                <th>End of Life</th>
+                <th>Days Left</th>
+                <th>Triggered Milestone</th>
+                <th>Dependent Consumers</th>
+              </tr>
+            </thead>
+            <tbody id="appsTable"></tbody>
+          </table>
+        </div>
+
+        <div class="card">
+          <h2 style="margin-top:0;">Audit Log (Formal Proof of Delivery)</h2>
+          <div id="logsContainer">
+            <p class="meta">No emails triggered yet.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card color-legend">
+        <h3 style="margin-top:0;">Color Code</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Timeframe</th>
+              <th>Color</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>6 months</td><td><span class="swatch" style="background:#FFFFFF; border:1px solid #cbd5e1;"></span> White</td></tr>
+            <tr><td>3 months</td><td><span class="swatch" style="background:#87CEEB;"></span> Sky Blue</td></tr>
+            <tr><td>2 months</td><td><span class="swatch" style="background:#40E0D0;"></span> Turquoise</td></tr>
+            <tr><td>1 month</td><td><span class="swatch" style="background:#2563EB;"></span> Blue</td></tr>
+            <tr><td>2 weeks</td><td><span class="swatch" style="background:#00FF00;"></span> Green</td></tr>
+            <tr><td>7 days</td><td><span class="swatch" style="background:#FACC15;"></span> Yellow</td></tr>
+            <tr><td>3 days</td><td><span class="swatch" style="background:#F97316;"></span> Orange</td></tr>
+            <tr><td>1 day</td><td><span class="swatch" style="background:#EF4444;"></span> Red</td></tr>
+          </tbody>
+        </table>
+      </aside>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='js/reminder_application_en.js') }}?v=2" defer></script>
+</body>
+</html>

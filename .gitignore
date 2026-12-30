@@ -1,0 +1,17 @@
+# Variables d'environnement (ne jamais pousser les vrais identifiants)
+.env
+
+# Environnements virtuels
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Rapports PDF générés lors des tests (sauf si tu veux en garder un en exemple)
+Report_Reminder_Applications_Lifecycle_*.pdf
+
+# Dossier de configuration PyCharm (au cas où)
+.idea/

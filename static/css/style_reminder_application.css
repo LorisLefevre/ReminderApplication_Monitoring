@@ -1,0 +1,146 @@
+body
+{
+    font-family: system-ui, sans-serif;
+    background: #f4f6f9;
+    color: #1f2937;
+    margin: 0; padding: 24px;
+}
+.container
+{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+header
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.controls
+{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+button
+{
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+button:hover
+{
+    background: #1d4ed8;
+}
+.card
+{
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+table
+{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+th, td
+{
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+.badge
+{
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.badge-alert
+{
+    background: #fee2e2;
+    color: #b91c1c;
+}
+.badge-ok
+{
+    background: #e5e7eb;
+    color: #4b5563;
+}
+.log-it1em
+{
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 4px;
+}
+.log-item pre
+{
+    white-space: pre-wrap;
+    font-family: inherit;
+    margin: 8px 0 0;
+    font-size: 13px;
+    color: #374151;
+}
+.meta
+{
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.main-layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.color-legend {
+  width: 240px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 20px;
+}
+
+.swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+.btn-lang {
+  background: #374151;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-lang:hover {
+  background: #1f2937;
+}

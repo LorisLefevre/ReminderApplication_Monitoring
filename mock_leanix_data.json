@@ -1,0 +1,49 @@
+{
+  "data": {
+    "allFactSheets": {
+      "edges": [
+        {
+          "node": {
+            "id": "app-001",
+            "name": "BillingCore Legacy",
+            "lifecycle": { "phase": "active", "endOfLife": "2027-03-30" },
+            "productOwner": { "name": "Jean Dupont", "email": "jean.dupont@entreprise.local" },
+            "consumers": [
+              {
+                "appName": "ClientPortal Web",
+                "productOwner": { "name": "Sylvie Martin", "email": "sylvie.martin@entreprise.local" }
+              },
+              {
+                "appName": "ERP Finance Sync",
+                "productOwner": { "name": "Marc Leroy", "email": "marc.leroy@entreprise.local" }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "id": "app-002",
+            "name": "OldAuth SSO",
+            "lifecycle": { "phase": "phaseOut", "endOfLife": "2027-01-06" },
+            "productOwner": { "name": "Claire Bernard", "email": "claire.bernard@entreprise.local" },
+            "consumers": [
+              {
+                "appName": "HR Portal",
+                "productOwner": { "name": "Lucas Petit", "email": "lucas.petit@entreprise.local" }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "id": "app-003",
+            "name": "ReportingV1 Engine",
+            "lifecycle": { "phase": "phaseOut", "endOfLife": "2026-12-31" },
+            "productOwner": { "name": "Thomas Moreau", "email": "thomas.moreau@entreprise.local" },
+            "consumers": []
+          }
+        }
+      ]
+    }
+  }
+}
